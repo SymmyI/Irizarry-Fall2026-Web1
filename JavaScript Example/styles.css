@@ -1,0 +1,81 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff5e4;
+}
+
+h1 {
+    color: #a74470;
+    text-align: center;
+}
+
+p {
+    color: #a74470;
+    text-align: center;
+}
+
+#left-container {
+    left: 0px;
+}
+
+#right-container {
+    right: 0px;
+}
+
+.container {
+    background-color: #f75794;
+    width: 15%;
+    top: 0px;
+    position: absolute;
+    height: 100%;
+    padding: 10px;
+}
+
+.queen-holder {
+    position: relative;
+    height: 24%;
+}
+
+.queen {
+    position: absolute;
+    max-width: 100%;
+    max-height: 100%;
+    z-index: 2;
+    cursor: grab;
+}
+
+button {
+    background-color: #ffb6d2;
+    color: #a74470;
+    border: solid #d97c9f 2px;
+    padding: 10px;
+    display: block;
+    margin: auto;
+    cursor: pointer;
+	position: relative;
+	z-index: 3;
+}
+
+/* Runway Stage */
+
+.stage {
+    width: 55%;
+    height: 15%;
+    background-color: #e91768;
+    border: solid #ffb6d2 4px;
+    position: absolute;
+    top: 20%;
+    left: 22%;
+    z-index: 1;
+}
+
+.walkway {
+    width: 25%;
+    height: 60%;
+     background-color: #e91768;
+    border: solid #ffb6d2 4px;
+    position: absolute;
+    top: 35%;
+    left: 37%;
+    z-index: 1;
+}
