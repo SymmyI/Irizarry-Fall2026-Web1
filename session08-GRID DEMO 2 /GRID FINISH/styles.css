@@ -1,0 +1,365 @@
+/* border-box fix */
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  /* remove margin and padding on body */
+  padding: 0;
+  margin: 0;
+  background-color: black;
+}
+
+/* Grouping example */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  text-transform: uppercase;
+}
+
+.wrapper {
+  background: white;
+  /* grid layout parent */
+ display: grid;
+  /* create 12 col layout */
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* padding on immediate children of wrapper */
+.wrapper>* {
+  padding: 20px;
+}
+
+header {
+  background: skyblue;
+  /* span all 12 cols*/
+  grid-column: 1 / 13;
+}
+
+main {
+  background: slategray;
+  /* span 6 cols */
+  grid-column: 4 / 10;
+}
+
+nav {
+  background: cadetblue;
+  /* span 3 cols */
+  grid-column: 1 / 4;
+}
+
+aside {
+  background: seagreen;
+  /* span 3 cols */
+  grid-column: 10 / 13;
+}
+
+/* span 2 rows */
+main,
+nav,
+aside {
+  grid-row: 2 / 4;
+}
+
+div.col-12 {  
+  background: rgb(255, 113, 210);
+  /* span all 12 cols */
+  grid-column: 1 / 13;
+}
+
+div.col-6l {
+  background-color: #0f0;
+  border: solid #000  1px;
+  /* span 6 cols on the left */
+  grid-column: 1 / 7;
+}
+
+
+
+div.col-6r {
+  background-color: rgb(25, 0, 255);
+  border: solid #000  1px;
+  /* span 6 cols on the right */
+  grid-column: 7 / 13;
+}
+
+div.col-3a {
+  background-color: rgb(255, 230, 0);
+  border: solid #000  1px;
+  /* span 3 cols in the middle */
+  grid-column: 7 / 10;
+}
+
+
+div.col-3b {
+  background-color: rgb(221, 23, 172);
+  border: solid #000  1px;
+  /* span 3 cols on the right */
+  grid-column: 10 / 13;
+}
+
+div.col-12TWO {  
+  background: rgb(241, 0, 0);
+  /* span all 12 cols */
+  grid-column: 1 / 13;
+}
+
+
+
+div.col-2r {
+  background-color: rgb(255, 254, 255);
+  border: solid #000  1px;
+  /* span 2 cols on the right */
+  grid-column: 11 / 13;
+}
+ 
+ div.col-9a { background-color: rgb(116, 154, 32);
+  border: solid #181904  8px;
+ 
+  grid-column: 2 / 11;
+
+ }
+
+
+
+div.col-1l { background-color: rgb(224, 125, 125);
+  border: solid #181904  4px;
+  
+  grid-column: 1 / 1;
+
+ }
+
+
+
+
+ div.col-4a { background-color: rgb(228, 105, 105);
+  border: solid #181904  4px;
+ 
+  grid-column: 1 / 5;
+
+ }
+
+ div.col-1 { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+  
+  grid-column: 5 / 6;
+
+ }
+
+ div.col-7a { background-color: rgb(255, 115, 0);
+  border: solid #181904  4px;
+ 
+  grid-column: 6 / 13;
+
+ }
+
+div.col-1a { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+  
+  grid-column: 5 / 6;
+
+ }
+div.col-1b { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+  
+  grid-column: 5 / 6;
+
+ }
+div.col-1c { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+ 
+  grid-column: 5 / 6;
+
+ }
+div.col-1d { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+ 
+  grid-column: 5 / 6;
+
+ }
+div.col-1e { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+
+  grid-column: 5 / 6;
+
+ }
+div.col-1f { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+ 
+  grid-column: 5 / 6;
+
+ }
+div.col-1g { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+  
+  grid-column: 5 / 6;
+
+ }
+div.col-1h { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+  
+  grid-column: 5 / 6;
+
+ }
+div.col-1i { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+  
+  grid-column: 5 / 6;
+
+ }
+div.col-1j { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+  
+  grid-column: 5 / 6;
+
+ }
+div.col-1k { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+  
+  grid-column: 5 / 6;
+
+ }
+div.col-1l { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+  
+  grid-column: 5 / 6;
+
+ }
+div.col-1m { background-color: rgb(87, 195, 195);
+  border: solid #fb00ff  10px;
+  
+  grid-column: 5 / 6;
+
+ }
+
+div.col-3g {
+  background-color: rgb(233, 91, 168);
+  border: solid #181904 4px;
+
+  grid-column: 1 / 4;
+
+}
+
+div.col-5c {
+  background-color: rgb(117, 201, 200);
+  border: solid #181904 4px;
+
+  grid-column: 4 / 9;
+
+}
+
+div.col-4e {
+  background-color: rgb(214, 72, 16);
+  border: solid #72e0f9 4px;
+
+  grid-column: 9 / 13;
+
+}
+
+div.col-2j {
+  background-color: rgb(163, 123, 232);
+  border: solid #c91111 4px;
+
+  grid-column: 1 / 3;
+
+}
+
+div.col-7n {
+  background-color: rgb(233, 105, 105);
+  border: solid #ff39eb 4px;
+
+  grid-column: 3 / 10;
+
+}
+
+div.col-3h {
+  background-color: rgb(145, 206, 89);
+  border: solid #181904 4px;
+
+  grid-column: 10 / 13;
+
+}
+
+
+div.col-1n {
+  background-color: rgb(255, 146, 194);
+  border: solid #1e21d1 4px;
+
+  grid-column: 1 / 2;
+
+}
+
+div.col-3i {
+  background-color: rgb(41, 106, 99);
+  border: solid #181904 4px;
+
+  grid-column: 2 / 5;
+
+}
+
+div.col-2k {
+  background-color: rgb(249, 228, 76);
+  border: solid #e00f0f 4px;
+
+  grid-column: 5 / 7;
+
+}
+
+div.col-6c {
+  background-color: rgb(200, 228, 41);
+  border: solid #7a2692 4px;
+
+  grid-column: 7 / 13;
+
+}
+
+div.col-8b {
+  background-color: rgb(216, 28, 132);
+  border: solid #62e3dd 4px;
+
+  grid-column: 1 / 9;
+
+}
+
+div.col-1o {
+  background-color: rgb(237, 92, 14);
+  border: solid #181904 4px;
+
+  grid-column: 9 / 10;
+
+}
+
+div.col-1p {
+  background-color: rgb(239, 114, 200);
+  border: solid #2578d0 4px;
+
+  grid-column: 10 / 11;
+
+}
+
+div.col-2l {
+  background-color: rgb(145, 117, 232);
+  border: solid #e3ee16 4px;
+
+  grid-column: 11 / 13;
+
+}
+
+
+
+
+footer {
+  background: darkslateblue;
+  /* span all 12 cols*/
+  grid-column: 1 / 13;
+}
